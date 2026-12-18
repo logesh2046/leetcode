@@ -29,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/logesh2046/leetcode/tree/master/1672-richest-customer-wealth) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/logesh2046/leetcode/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
