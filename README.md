@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0507-perfect-number](https://github.com/logesh2046/leetcode/tree/master/0507-perfect-number) |
 | [3870-count-commas-in-range](https://github.com/logesh2046/leetcode/tree/master/3870-count-commas-in-range) |
 ## Hash Table
 |  |
